@@ -1624,6 +1624,10 @@ BuildCciEstimates <- function(modelOutput) {
 #' Aggregate group-level evaluation metrics (bias, RMSE, coverage, etc.)
 #' across all per-replicate Monte Carlo `.rds` files.
 #'
+#' Adapted from get_all_metrics() in https://github.com/smildiner/bipolar
+#' (MIT License, Copyright (c) 2023 Sebastian Mildiner Moraga); see
+#' THIRD_PARTY_LICENSES.md. Changed to read replicate files in parallel.
+#'
 #' Used by `hmm_check_simulation.R` to compare recovered parameter
 #' estimates against the known data-generating values. Reads each
 #' replicate's bundle, extracts the relevant MAP and CCI entries, and

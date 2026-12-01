@@ -1,6 +1,6 @@
 # Craving in Daily Life: EMA Analysis Code
 
-![tests](https://github.com/sergejgrunevski/EMA_Urge_Value_Daily_Life/actions/workflows/tests.yml/badge.svg)
+![tests](https://github.com/sergejgrunevski/EMA_Urge_Value_Daily_Life/actions/workflows/tests.yml/badge.svg?branch=main)
 
 Analysis code for an ecological momentary assessment (EMA) study of drug and
 food craving in people with opioid use disorder (OUD) and control
@@ -136,9 +136,11 @@ and profile mixed models and take the longest.
 .
 ├── .github/workflows/      CI: runs the tests on every push
 ├── .here                   marks the project root for here::here()
+├── CITATION.cff            citation metadata (read by GitHub and Zenodo)
 ├── EMA_Urge_Value_Daily_Life.Rproj
 ├── LICENSE.md
 ├── README.md
+├── THIRD_PARTY_LICENSES.md license notice for adapted MIT code
 ├── renv.lock               package versions used for the analyses
 ├── renv/                   renv project files (library is restored locally)
 ├── data/
@@ -164,12 +166,14 @@ script loads `src/core/main_code_resources.R` except
 `hmm_monte_carlo_simulation.R`, which needs only the HMM helpers.
 
 Several functions in `src/hmm/hmm_code_resources.R` are adapted from other
-code and keep their original names and style. `burn_custom`,
-`obtain_gamma_custom`, `vit_mHMM_custom`, their helpers, and the Rcpp forward
-pass are adapted from [mHMMbayes](https://github.com/emmekeaarts/mHMMbayes)
-(GPL-3). `get_all_metrics_par` is adapted from an MIT-licensed simulation
-code base; its copyright and license notice are in
-`THIRD_PARTY_LICENSES.md`.
+code and keep their original names and style. `obtain_gamma_custom`,
+`vit_mHMM_custom`, their helpers, and the Rcpp forward pass are adapted from
+[mHMMbayes](https://github.com/emmekeaarts/mHMMbayes) (GPL-3).
+`burn_custom` is adapted from `burn()` in
+[simHMM](https://github.com/smildiner/simHMM) (GPL-3).
+`get_all_metrics_par` is adapted from `get_all_metrics()` in
+[bipolar](https://github.com/smildiner/bipolar) (MIT); its copyright and
+license notice are in `THIRD_PARTY_LICENSES.md`.
 
 ## License
 

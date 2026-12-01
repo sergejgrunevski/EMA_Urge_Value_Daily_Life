@@ -275,9 +275,8 @@ PUBLIC_DEMOGRAPHICS_PATH   <- file.path(DATA_PUBLIC_DIR, PUBLIC_DEMOGRAPHICS_FIL
 ##                                                                            ##
 ##                       PUBLIC DATA                                          ##
 ##                                                                            ##
-##  The analyses read the three de-identified CSVs that                       ##
-##  public_data_export.R writes. The column lists below define those          ##
-##  files, so the export and the readers cannot drift apart.                  ##
+##  The analyses read the three de-identified CSVs in data/public/. The       ##
+##  column lists below define those files.                                    ##
 ##                                                                            ##
 ################################################################################
 
@@ -428,116 +427,4 @@ SelectPromptType <- function(promptData, selectedPromptType) {
   promptData %>%
     dplyr::filter(promptType == selectedPromptType) %>%
     dplyr::select(dplyr::all_of(c(PUBLIC_KEY_COLUMNS, typeColumns)))
-}
-
-
-################################################################################
-##                                                                            ##
-##                       RAW DATA NA SENTINELS                                ##
-##                                                                            ##
-##  Every string any raw export uses to mean "missing". One shared set so     ##
-##  all readers treat missingness the same way. The CONDITION_SKIPPED /       ##
-##  NO_ANSWER / SKIPPED codes come from the EMA app exports; the "#" codes    ##
-##  from spreadsheet exports.                                                 ##
-##                                                                            ##
-################################################################################
-
-NA_VALUES <- c(
-  "", " ", "NA", "N/A", "n/a", "N/a", "NaN", "#NA", "#N/A",
-  "CONDITION_SKIPPED", "NO_ANSWER", "SKIPPED"
-)
-
-
-################################################################################
-##                                                                            ##
-##                       RAW FTND SMOKER-STATUS CONSTANTS                     ##
-##                                                                            ##
-##  Used by demographics_clinical_table_wrangling.R to score the FTND.        ##
-##                                                                            ##
-################################################################################
-
-# REDCap exports and Drive files name the participant ID column differently.
-REDCAP_SUBJECT_ID_COLUMN <- "Subject ID"
-DRIVE_SUBJECT_ID_COLUMN  <- "Subject ID:"
-
-FTND_DRIVE_FILE  <- "FTND_Drive.csv"
-FTND_REDCAP_FILE <- "FTND_Redcap.csv"
-
-FTND_SMOKER_COLUMN <- "Are you a current smoker?"
-# Any smoker-status response containing this text marks a current smoker
-# (e.g. "Yes - current smoker." and "Yes - current smoker but I am trying
-# to quit ...").
-FTND_CURRENT_SMOKER_MARKER <- "Yes"
-
-FTND_COMMENTS_COLUMN <- "Comments:"
-
-# Assessor comments on the FTND indicating that a "Yes" smoker uses a
-# non-cigarette nicotine product (vape, hookah, cigarillos) rather than
-# cigarettes. Such participants are treated as non-smokers so no FTND score is
-# kept. Matched exactly, typos included, as they appear in the raw exports.
-VAPE_COMMENTS <- c(
-  "Vapes, does not smoke cigarettes.",
-  "Smoke Black & Milds not cigarettes.",
-  paste("uses e-cigarette, does not smoke regular cigarettes at all,",
-        "switched last year"),
-  "Smokes black and milds",
-  "Smoking refers to hookah",
-  paste("uses vape most of the time now, but uses cigarettes on occasion --",
-        "Q1, Q3 refers to vaping, Q4 refers to cigarette, Q6 will not smoke",
-        "cigarettes if sick, but will use vape"),
-  paste("Past smoker, now uses vaping products - questions answered are in",
-        "relation to vaping"),
-  "Referring to vaping products",
-  "Does not smoke cigarettes just vapes nicotine products",
-  "Smokes e-cigarette/vape",
-  "Questions referring to Vaping products not cigarettes",
-  "Doesn't smoke cigarettes, responses reflect vaping.",
-  "Uses vape products",
-  "Questions referring to vaping products",
-  "only vapes, does not smoke cigarettes",
-  "4. - Vape - no cigarettes",
-  "Answers refer to vaping",
-  "Subject vapes nicotene, but does not smoke cigarettes",
-  "Subject no longer smoked cigarettes, they vape.",
-  "4. Nicotine vape",
-  "Subject does not smoke cigarettes, they vape.",
-  "Vapes nicotine  4. hits on the vape",
-  "Subject Vapes.",
-  "Subject vapes"
-)
-
-# Participants who vape but answered the FTND as current smokers about their
-# vaping without a VAPE_COMMENTS note, so they are also treated as
-# non-smokers.
-FTND_VAPER_CATEGORY <- "ftndVaper"
-
-
-################################################################################
-##                                                                            ##
-##                       PARTICIPANT EXCLUSION METADATA                       ##
-##                                                                            ##
-##  Subject IDs are kept out of source code in a CSV at                       ##
-##  data/participantExclusions.csv with two columns:                          ##
-##  SubID, category. LoadParticipantExclusions() reads it once and returns    ##
-##  a named list of integer vectors keyed by category.                        ##
-##                                                                            ##
-################################################################################
-
-PARTICIPANT_EXCLUSIONS_PATH <- file.path(DATA_DIR, "participantExclusions.csv")
-
-#' Read the participant-exclusions CSV and return a named list of
-#' integer-vector exclusion sets keyed by category.
-#'
-#' Returns:
-#'   list: with names matching distinct `category` values; each element is
-#'     an integer vector of SubIDs. Empty list if the file is missing
-#'     (with a warning), so calling code can decide how to handle it.
-LoadParticipantExclusions <- function(path = PARTICIPANT_EXCLUSIONS_PATH) {
-  if (!file.exists(path)) {
-    warning("participantExclusions.csv not found at ", path,
-            "; returning empty exclusion sets.", call. = FALSE)
-    return(list())
-  }
-  raw <- readr::read_csv(path, show_col_types = FALSE)
-  split(raw$SubID, raw$category)
 }
