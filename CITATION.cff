@@ -1,0 +1,31 @@
+cff-version: 1.2.0
+message: "If you use this code or data, please cite the article and this archive."
+title: "Craving in Daily Life: EMA Analysis Code"
+type: software
+authors:
+  - family-names: Grunevski
+    given-names: Sergej
+    orcid: "https://orcid.org/0000-0002-2355-0502"
+  - family-names: Alvarez
+    given-names: Emmanuel E.
+    orcid: "https://orcid.org/0000-0003-4943-9981"
+  - family-names: Schweitzer
+    given-names: Emma M.
+    orcid: "https://orcid.org/0000-0001-5254-2109"
+  - family-names: Kong
+    given-names: Julia
+    orcid: "https://orcid.org/0000-0001-5982-7721"
+  - family-names: Hafezi
+    given-names: Sahar
+    orcid: "https://orcid.org/0009-0007-2531-6270"
+  - family-names: Konova
+    given-names: Anna B.
+    orcid: "https://orcid.org/0000-0001-8894-6164"
+license: GPL-3.0-only
+repository-code: "https://github.com/sergejgrunevski/EMA_Urge_Value_Daily_Life"
+version: 1.0.0
+keywords:
+  - ecological momentary assessment
+  - craving
+  - opioid use disorder
+  - hidden Markov model
