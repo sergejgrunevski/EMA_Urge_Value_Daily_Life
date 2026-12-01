@@ -25,7 +25,9 @@ license: GPL-3.0-only
 repository-code: "https://github.com/sergejgrunevski/EMA_Urge_Value_Daily_Life"
 version: 1.0.0
 keywords:
-  - ecological momentary assessment
   - craving
-  - opioid use disorder
-  - hidden Markov model
+  - decision making
+  - opioids
+  - food
+  - experience sampling
+  - computational modeling
