@@ -1,0 +1,11 @@
+# macOS / archive junk
+.DS_Store
+__MACOSX/
+
+# R session files
+.Rhistory
+.RData
+.Rproj.user/
+
+# Generated outputs (chain .rds files are large; rerun to regenerate).
+results/

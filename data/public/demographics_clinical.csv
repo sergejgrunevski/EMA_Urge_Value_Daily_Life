@@ -1,0 +1,118 @@
+participant,group,gender,ethnicity,race,age,education,income,nonverbalIq,numeracy,bdi,staiT,currentSmoker,ftnd,usedAlcohol,lifetimeAlcoholUseYears,usedHeroin,lifetimeHeroinUseYears,usedOtherOpiate,lifetimeOtherOpiateUseYears,usedCocaine,lifetimeCocaineUseYears,historyOfIntravenousUse,medication,treatmentDurationMonths,medicationDuration,historyOfOverdose,hivPositive,hepatitisABCPositive
+789,OUD,Female,Not Hispanic or Latino,Black or African American,48,Primary complete,300,78,2,29,61,1,2,1,10,1,20,0,NA,1,20,0,Suboxone/Buprenorphine,32,Short-acting,1,0,0
+887,OUD,Female,Not Hispanic or Latino,Black or African American,72,Primary complete,820,93,2,12,23,0,NA,1,5,1,37,0,NA,1,4,1,Suboxone/Buprenorphine,16,Short-acting,0,0,1
+235,OUD,Female,Not Hispanic or Latino,Black or African American,46,High school completed/GED,300,94,2,1,42,1,4,1,2,1,24,0,NA,1,10,0,Suboxone/Buprenorphine,24,Short-acting,0,0,0
+773,OUD,Male,Not Hispanic or Latino,White or Caucasian,49,High school completed/GED,500,80,3,22,49,1,8,1,33,1,31,0,NA,1,31,1,Suboxone/Buprenorphine,47.39421813403417,Short-acting,1,0,1
+790,OUD,Male,Not Hispanic or Latino,Black or African American,59,High school completed/GED,400,88,3,15,41,1,8,1,27,1,35,1,5,1,5,0,Suboxone/Buprenorphine,1,Short-acting,0,0,0
+413,CONTROL,Female,Not Hispanic or Latino,White or Caucasian,65,Some college,1995,109,4,1,37,0,NA,1,40,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
+482,CONTROL,Female,Not Hispanic or Latino,White or Caucasian,59,Some college,3600,105,4,4,34,0,NA,1,39,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
+844,CONTROL,Female,Not Hispanic or Latino,Asian,47,Graduate complete,600,96,4,7,44,0,NA,0,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
+403,CONTROL,Female,Not Hispanic or Latino,White or Caucasian,60,College complete,2000,111,5,0,22,0,NA,1,50,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
+193,CONTROL,Male,Not Hispanic or Latino,White or Caucasian,63,College complete,10000,108,5,3,26,0,NA,1,45,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
+691,CONTROL,Male,Not Hispanic or Latino,Black or African American,51,Some college,2500,84,2,10,41,0,NA,1,31,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
+826,CONTROL,Male,Not Hispanic or Latino,White or Caucasian,58,Some college,4000,105,4,1,26,0,NA,1,41,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
+763,CONTROL,Male,Not Hispanic or Latino,White or Caucasian,62,College complete,8000,92,3,1,31,0,NA,1,40,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
+216,CONTROL,Male,Not Hispanic or Latino,Black or African American,50,Some college,1100,77,4,4,24,0,NA,1,48,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
+274,OUD,Male,Not Hispanic or Latino,White or Caucasian,35,High school completed/GED,4800,90,2,14,46,1,3,1,4.5,1,10,0,NA,1,4,1,Suboxone/Buprenorphine,18,Short-acting,1,0,0
+287,OUD,Female,Not Hispanic or Latino,Black or African American,53,High school completed/GED,150,75,1,29,47,0,NA,1,12,1,12,0,NA,1,7,0,Methadone,24,Short-acting,1,0,0
+518,OUD,Male,Hispanic or Latino,White or Caucasian,39,Some college,2200,100,4,18,57,1,5,1,30,1,0.038,1,7,1,11,0,Vivitrol/Naltrexone,9,Long-acting,1,0,0
+514,OUD,Male,Not Hispanic or Latino,Black or African American,47,High school completed/GED,120,90,2,2,42,1,6,1,12.5,1,12.5,0,NA,1,0.083,1,Suboxone/Buprenorphine,9,Short-acting,0,0,0
+753,CONTROL,Female,Hispanic or Latino,White or Caucasian,33,College complete,0,120,5,12,46,0,NA,1,13,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
+276,OUD,Male,Not Hispanic or Latino,Black or African American,27,College complete,450,90,2,9,44,0,NA,1,17,1,1,1,1.5,0,NA,0,Suboxone/Buprenorphine,5,Short-acting,1,0,0
+406,CONTROL,Female,Not Hispanic or Latino,White or Caucasian,53,College complete,1976,109,4,8,38,0,NA,1,38,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
+968,CONTROL,Male,Not Hispanic or Latino,Black or African American,24,College complete,700,71,2,0,32,0,NA,0,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
+314,CONTROL,Male,Hispanic or Latino,Black or African American,29,College complete,950,120,4,17,38,0,NA,1,8,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
+434,OUD,Female,Not Hispanic or Latino,Black or African American,43,High school completed/GED,370,94,2,23,54,1,6,1,2,1,17,1,10,1,17,0,Suboxone/Buprenorphine,9,Short-acting,1,0,0
+185,OUD,Male,Not Hispanic or Latino,Black or African American,65,Graduate complete,1000,97,1,10,31,1,0,1,44,1,23,0,NA,1,0.019,0,Suboxone/Buprenorphine,18,Short-acting,1,0,1
+985,CONTROL,Male,Hispanic or Latino,Other or More than One Race,21,Some college,2500,120,5,2,22,0,NA,1,1,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
+475,CONTROL,Male,Not Hispanic or Latino,White or Caucasian,47,College complete,5000,125,6,0,23,0,NA,1,6,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
+218,CONTROL,Female,Not Hispanic or Latino,Black or African American,42,Some college,8300,98,4,0,25,0,NA,1,1,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
+534,CONTROL,Male,Not Hispanic or Latino,Black or African American,52,Some college,100,112,5,9,41,0,NA,1,0,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
+409,CONTROL,Female,Not Hispanic or Latino,Black or African American,45,College complete,6000,120,6,1,23,0,NA,1,23,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
+484,CONTROL,Female,Not Hispanic or Latino,Black or African American,50,College complete,4000,106,4,0,21,0,NA,1,30,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
+657,OUD,Male,Not Hispanic or Latino,Black or African American,53,High school completed/GED,300,78,3,16,42,0,NA,1,20,1,30,1,2,1,30,0,Suboxone/Buprenorphine,44.2299605781866,Short-acting,1,0,0
+432,CONTROL,Male,Not Hispanic or Latino,Black or African American,58,College complete,4700,114,4,0,28,0,NA,1,40,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
+345,OUD,Female,Hispanic or Latino,White or Caucasian,46,Graduate complete,2400,86,2,37,53,1,3,1,2,1,10,0,NA,1,1,0,Suboxone/Buprenorphine,61.03285151116951,Short-acting,0,0,0
+972,CONTROL,Male,Hispanic or Latino,Other or More than One Race,34,High school completed/GED,2000,86,2,3,20,0,NA,1,5,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
+139,OUD,Female,Not Hispanic or Latino,White or Caucasian,32,Some college,2000,105,5,22,49,1,4,1,12,1,5,1,2,1,3,0,Methadone,17,Short-acting,0,0,0
+377,OUD,Female,Not Hispanic or Latino,White or Caucasian,46,College complete,650,106,4,31,55,0,NA,1,27,1,15,1,20,1,15,1,Methadone,84,Short-acting,0,0,0
+615,OUD,Female,Not Hispanic or Latino,Other or More than One Race,33,Some college,380,100,3,5,36,1,4,1,18,1,1,1,3,1,1,0,Methadone,67,Short-acting,0,0,0
+978,OUD,Male,Not Hispanic or Latino,Other or More than One Race,57,Some college,5500,102,3,11,39,0,NA,1,40,1,40,1,15,1,40,1,Methadone,13.032851511169515,Short-acting,0,0,1
+688,OUD,Female,Not Hispanic or Latino,Black or African American,59,High school completed/GED,400,95,3,24,39,1,5,1,39,1,19,0,NA,1,24,0,Methadone,1.5584756898817345,Short-acting,0,0,0
+438,OUD,Male,Not Hispanic or Latino,Black or African American,51,Some college,3200,112,4,10,39,1,NA,1,38,1,27,1,4,1,34,0,Methadone,5,Short-acting,1,0,0
+750,OUD,Male,Not Hispanic or Latino,White or Caucasian,41,High school completed/GED,430,86,5,23,52,1,9,1,31,1,25,1,6.5,1,26,1,Suboxone/Buprenorphine,30,Short-acting,1,0,1
+931,OUD,Female,Not Hispanic or Latino,White or Caucasian,32,Some college,185,125,5,20,56,0,NA,1,10,1,15,1,10,1,5,1,Methadone,25.032851511169515,Short-acting,1,0,1
+284,OUD,Male,Not Hispanic or Latino,White or Caucasian,46,College complete,2130,87,4,6,23,1,3,1,3,1,20,0,NA,1,10,0,Suboxone/Buprenorphine,3.492772667542707,Short-acting,1,0,0
+370,OUD,Female,Not Hispanic or Latino,Black or African American,59,Some college,1196,97,4,7,28,1,1,1,44,1,27,0,NA,1,27,1,Suboxone/Buprenorphine,1,Short-acting,0,1,1
+337,OUD,Male,Not Hispanic or Latino,White or Caucasian,29,Some college,680,120,5,21,52,1,2,1,12,1,5.5,1,1,1,3.5,0,Methadone,19.68988173455979,Short-acting,1,0,0
+577,OUD,Male,Not Hispanic or Latino,Black or African American,61,College complete,792,94,3,4,30,0,NA,NA,45,NA,46,NA,1,NA,44,0,Suboxone/Buprenorphine,42,Short-acting,1,0,0
+352,CONTROL,Male,Not Hispanic or Latino,White or Caucasian,26,College complete,3500,98,5,7,37,0,NA,1,6,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
+243,OUD,Male,Not Hispanic or Latino,White or Caucasian,37,Some college,1500,92,4,6,34,1,5,1,21,1,4,1,17,1,9,0,Methadone,30,Short-acting,0,0,0
+313,CONTROL,Male,Not Hispanic or Latino,Black or African American,53,Some college,500,89,4,0,21,0,NA,1,30,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
+625,CONTROL,Male,Not Hispanic or Latino,White or Caucasian,20,Some college,160,130,5,16,51,0,NA,1,3,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
+464,CONTROL,Male,Not Hispanic or Latino,White or Caucasian,30,Some graduate,4600,92,6,4,36,0,NA,1,0,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
+899,CONTROL,Female,Not Hispanic or Latino,White or Caucasian,37,Graduate complete,5000,125,5,1,26,0,NA,1,2,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
+628,CONTROL,Male,Not Hispanic or Latino,Black or African American,44,College complete,NA,96,5,0,24,0,NA,1,15,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
+543,CONTROL,Female,Not Hispanic or Latino,Black or African American,43,College complete,2600,102,4,8,31,1,1,1,10,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
+426,CONTROL,Female,Not Hispanic or Latino,Asian,56,Graduate complete,4000,NA,5,1,23,0,NA,0,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
+208,CONTROL,Male,Not Hispanic or Latino,Asian,28,Graduate complete,4000,132,6,0,22,0,NA,1,6,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
+447,CONTROL,Female,Not Hispanic or Latino,Asian,49,High school completed/GED,1500,NA,4,14,31,0,NA,0,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
+351,OUD,Female,Not Hispanic or Latino,Black or African American,54,Primary complete,350,78,1,37,72,1,7,1,30,1,30,0,NA,1,30,0,Suboxone/Buprenorphine,102,Short-acting,0,0,0
+267,CONTROL,Female,Not Hispanic or Latino,White or Caucasian,31,Graduate complete,2500,130,5,13,42,0,NA,1,13,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
+715,CONTROL,Female,Not Hispanic or Latino,Black or African American,42,High school completed/GED,1650,109,2,1,36,1,1,1,18,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
+441,OUD,Female,Not Hispanic or Latino,Black or African American,56,Primary complete,625,83,2,11,39,1,1,1,5,1,34,0,NA,0,NA,0,Suboxone/Buprenorphine,12,Short-acting,0,0,0
+477,OUD,Male,Hispanic or Latino,Other or More than One Race,53,Primary complete,640,59,1,7,38,1,2,1,3,1,2,0,NA,1,2,0,Methadone,18,Short-acting,0,0,0
+788,CONTROL,Female,Not Hispanic or Latino,Black or African American,63,Graduate complete,875,82,5,12,31,0,NA,1,40,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
+940,OUD,Male,Not Hispanic or Latino,Black or African American,52,High school completed/GED,0,48,3,22,51,1,5,1,4,1,15,0,NA,0,NA,0,Suboxone/Buprenorphine,5,Short-acting,0,0,0
+524,OUD,Male,Not Hispanic or Latino,Asian,40,College complete,1500,120,5,12,46,0,NA,1,20,1,6,1,4,1,4,0,Suboxone/Buprenorphine,36,Long-acting,0,0,0
+303,OUD,Male,Not Hispanic or Latino,White or Caucasian,31,Graduate complete,3500,115,5,15,45,0,NA,1,14,0,NA,1,3,0,NA,0,Methadone,24,Short-acting,0,0,0
+975,OUD,Male,Not Hispanic or Latino,Other or More than One Race,47,Primary complete,416,115,4,27,56,1,2,1,30,1,5,0,NA,1,20,0,Methadone,12,Short-acting,0,0,0
+969,CONTROL,Female,Not Hispanic or Latino,Black or African American,38,College complete,550,100,6,9,32,0,NA,0,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
+637,CONTROL,Female,Not Hispanic or Latino,White or Caucasian,57,College complete,2250,127,5,1,33,0,NA,1,54,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
+840,OUD,Female,Hispanic or Latino,White or Caucasian,30,Some college,390,102,2,35,61,0,NA,1,14,1,3,1,2,1,9,1,Vivitrol/Naltrexone,6,Long-acting,0,0,0
+213,OUD,Female,Not Hispanic or Latino,White or Caucasian,30,High school completed/GED,6250,100,3,18,48,1,6,1,15,1,5,1,6,1,5,1,Methadone,113,Short-acting,1,0,1
+754,OUD,Male,Not Hispanic or Latino,Black or African American,65,Some college,882,88,3,5,38,1,2,1,53,1,25,0,NA,1,32,0,Suboxone/Buprenorphine,10,Short-acting,1,0,0
+135,OUD,Male,Not Hispanic or Latino,White or Caucasian,46,Some graduate,0,96,4,9,33,1,1,1,15,1,20,0,NA,1,15,1,Suboxone/Buprenorphine,4.68988173455979,Short-acting,0,0,1
+726,OUD,Female,Hispanic or Latino,Other or More than One Race,33,Some college,150,109,6,30,53,1,0,1,11,1,15,1,1,1,16,0,Methadone,2.0985545335085414,Short-acting,0,0,0
+947,OUD,Female,Not Hispanic or Latino,White or Caucasian,40,High school completed/GED,1000,102,4,20,40,0,NA,1,1,1,20,1,20,1,10,0,Methadone,0.8212877792378449,Short-acting,0,0,0
+712,CONTROL,Male,Not Hispanic or Latino,Asian,20,Some college,50,92,5,0,20,0,NA,1,1,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
+881,OUD,Male,Not Hispanic or Latino,Other or More than One Race,66,Some college,1148,73,3,11,44,1,5,1,48,1,5,0,NA,1,45,0,Methadone,18,Short-acting,0,0,1
+491,OUD,Female,Not Hispanic or Latino,White or Caucasian,33,Some college,30,112,3,29,51,0,NA,1,18,1,15,1,5,1,3,1,Methadone,96,Short-acting,1,0,0
+104,OUD,Male,Not Hispanic or Latino,White or Caucasian,62,College complete,850,108,5,10,34,0,NA,1,23,1,20,1,10,1,7,1,Methadone,16,Short-acting,0,0,0
+964,OUD,Male,Not Hispanic or Latino,White or Caucasian,37,Some college,800,98,5,8,39,1,2,1,12,1,15,1,4,1,20,0,Methadone,24.09855453350854,Short-acting,0,0,0
+922,OUD,Male,Not Hispanic or Latino,White or Caucasian,53,High school completed/GED,1656,106,5,11,60,1,6,1,40,1,6,1,1,1,25,1,Methadone,30,Short-acting,1,0,0
+382,OUD,Female,Not Hispanic or Latino,Black or African American,56,High school completed/GED,892,99,3,7,28,1,3,1,30,1,2,1,5,1,40,0,Suboxone/Buprenorphine,7,Short-acting,0,0,0
+572,OUD,Male,Hispanic or Latino,White or Caucasian,39,Some college,3000,102,4,15,50,1,2,1,1,0,NA,1,12,0,NA,0,Methadone,15,Short-acting,0,0,0
+461,OUD,Male,Hispanic or Latino,Black or African American,45,High school completed/GED,2600,92,2,29,47,1,3,1,15,1,26,1,5,1,30,1,Suboxone/Buprenorphine,4,Short-acting,1,0,0
+717,OUD,Male,Not Hispanic or Latino,Black or African American,63,High school completed/GED,0,82,5,17,47,1,3,1,50,1,2,0,NA,1,31,0,Suboxone/Buprenorphine,1,Short-acting,0,0,0
+919,OUD,Female,Not Hispanic or Latino,White or Caucasian,31,College complete,700,92,2,41,61,0,NA,1,15,1,2,1,5,0,NA,0,Suboxone/Buprenorphine,4,Short-acting,1,0,0
+290,OUD,Male,Not Hispanic or Latino,Black or African American,41,College complete,3400,96,4,11,39,1,1,1,10,1,3,0,NA,1,10,0,Suboxone/Buprenorphine,1,Short-acting,0,0,0
+375,CONTROL,Female,Not Hispanic or Latino,Other or More than One Race,26,Some graduate,1000,100,3,10,38,0,NA,1,5,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
+731,CONTROL,Female,Not Hispanic or Latino,Asian,30,College complete,2900,105,5,10,49,0,NA,1,5,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
+391,OUD,Male,Not Hispanic or Latino,Black or African American,59,High school completed/GED,800,102,2,18,39,1,1,1,30,1,25,0,NA,1,25,0,Suboxone/Buprenorphine,11,Short-acting,1,0,0
+765,CONTROL,Male,Not Hispanic or Latino,Black or African American,46,Some college,8000,70,2,13,36,0,NA,1,30,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
+209,OUD,Male,Hispanic or Latino,Black or African American,38,College complete,0,112,5,4,24,1,2,1,21,1,3,1,4,1,3,1,Methadone,4,Short-acting,0,0,1
+258,CONTROL,Female,Not Hispanic or Latino,White or Caucasian,22,Some college,600,111,6,5,33,0,NA,1,5,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
+595,OUD,Male,Not Hispanic or Latino,White or Caucasian,39,High school completed/GED,764,68,1,11,42,1,5,0,NA,1,4,1,6,1,8,1,Methadone,33,Short-acting,1,0,1
+756,CONTROL,Male,Not Hispanic or Latino,Asian,27,College complete,4000,92,4,4,40,0,NA,1,7,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
+429,OUD,Male,Not Hispanic or Latino,Asian,23,College complete,3000,96,5,7,20,1,0,1,6,1,3,1,3,1,6,0,Methadone,18,Short-acting,1,0,0
+191,CONTROL,Male,Not Hispanic or Latino,Black or African American,53,Some college,2000,112,4,1,39,0,NA,1,30,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
+552,OUD,Male,Not Hispanic or Latino,White or Caucasian,41,High school completed/GED,300,92,5,5,28,0,NA,1,21,1,13,1,14,1,5,1,Methadone,1.6898817345597896,Short-acting,1,0,0
+966,CONTROL,Female,Not Hispanic or Latino,Black or African American,37,Graduate complete,150,105,5,0,20,0,NA,1,20,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
+542,CONTROL,Female,Not Hispanic or Latino,Asian,34,Graduate complete,1500,109,4,0,33,0,NA,1,10,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
+560,OUD,Male,Not Hispanic or Latino,Black or African American,70,Some college,852,73,3,21,46,1,1,1,35,1,40,1,10,1,40,0,Methadone,24,Short-acting,0,0,0
+941,CONTROL,Female,Not Hispanic or Latino,White or Caucasian,46,College complete,10000,131,6,0,30,0,NA,1,27,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
+676,OUD,Male,Not Hispanic or Latino,White or Caucasian,26,Some college,2000,100,5,43,68,0,NA,1,13,1,10,1,10,1,8,1,Methadone,1,Short-acting,0,0,0
+833,OUD,Male,Not Hispanic or Latino,White or Caucasian,61,Some college,1300,102,4,7,42,1,0,1,45,1,40,1,20,1,15,1,Methadone,9.032851511169515,Short-acting,0,0,0
+747,OUD,Female,Not Hispanic or Latino,Black or African American,53,High school completed/GED,191,87,2,11,23,1,4,0,NA,1,23,0,NA,1,10,0,Methadone,3,Short-acting,0,0,0
+812,CONTROL,Female,Hispanic or Latino,Other or More than One Race,37,College complete,1800,98,2,1,39,0,NA,1,2,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
+996,CONTROL,Female,Not Hispanic or Latino,Asian,30,Graduate complete,2400,105,3,9,32,0,NA,1,1,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
+234,CONTROL,Male,Not Hispanic or Latino,White or Caucasian,21,Some college,400,115,6,19,55,0,NA,1,2,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
+222,CONTROL,Male,Not Hispanic or Latino,Black or African American,44,High school completed/GED,3700,57,1,17,42,1,3,1,1,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
+428,CONTROL,Male,Not Hispanic or Latino,White or Caucasian,50,High school completed/GED,0,80,2,3,26,0,NA,1,3,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
+137,OUD,Male,Not Hispanic or Latino,Other or More than One Race,30,High school completed/GED,1200,94,4,11,49,0,NA,1,9,1,12,1,7,1,12,1,Suboxone/Buprenorphine,9,Short-acting,1,0,1
+394,CONTROL,Female,Not Hispanic or Latino,Black or African American,45,High school completed/GED,989,80,2,14,36,0,NA,1,43,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
+214,OUD,Female,Not Hispanic or Latino,White or Caucasian,28,High school completed/GED,150,98,3,23,54,0,NA,1,4,1,12,1,7,1,5,0,Methadone,NA,Short-acting,NA,0,0
+674,OUD,Male,Not Hispanic or Latino,White or Caucasian,50,Some college,6700,100,5,33,52,0,NA,1,31,1,1,1,7,1,20,0,Methadone,0.2628120893561104,Short-acting,0,0,0
+859,OUD,Female,Not Hispanic or Latino,White or Caucasian,55,Some college,1700,115,5,23,57,1,2,1,8,1,28,0,NA,1,6,1,Methadone,14.032851511169515,Short-acting,1,0,0
+680,OUD,Male,Not Hispanic or Latino,White or Caucasian,51,High school completed/GED,0,92,4,19,49,0,NA,1,20,1,10,1,15,1,20,1,Methadone,12,Short-acting,0,0,0

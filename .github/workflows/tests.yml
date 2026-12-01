@@ -1,0 +1,52 @@
+name: tests
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+  workflow_dispatch:
+
+jobs:
+  testthat:
+    # Pinned: ubuntu-latest moves to new compilers and CMake releases that
+    # the lockfile's older package versions cannot build with.
+    runs-on: ubuntu-24.04
+    env:
+      # Lets renv install simHMM from GitHub without hitting the anonymous
+      # API rate limit.
+      GITHUB_PAT: ${{ secrets.GITHUB_TOKEN }}
+      # Install prebuilt Ubuntu 24.04 binaries instead of compiling every
+      # package from source.
+      RENV_CONFIG_REPOS_OVERRIDE: https://packagemanager.posit.co/cran/__linux__/noble/latest
+    steps:
+      - uses: actions/checkout@v5
+
+      # System libraries behind flextable/officer (fonts, text shaping),
+      # ggplot2 add-ons, and the network packages renv needs. libnlopt-dev
+      # lets nloptr (an lme4 dependency) link the system NLopt rather than
+      # build its bundled copy, which fails under CMake 4. The igraph binary
+      # (via markovchain) links GLPK and GMP; data.table and stringi link
+      # zlib and ICU.
+      - name: Install system libraries
+        run: |
+          sudo apt-get update
+          sudo apt-get install -y \
+            libcurl4-openssl-dev libssl-dev libxml2-dev \
+            libfontconfig1-dev libfreetype6-dev libharfbuzz-dev \
+            libfribidi-dev libpng-dev libjpeg-dev libtiff5-dev \
+            libcairo2-dev libnlopt-dev \
+            libglpk-dev libgmp-dev zlib1g-dev libicu-dev
+
+      - uses: r-lib/actions/setup-r@v2
+        with:
+          r-version: renv
+          use-public-rspm: true
+
+      # Restores renv.lock (default profile) and caches the library between
+      # runs, so only the first run installs everything.
+      - uses: r-lib/actions/setup-renv@v2
+
+      - name: Run tests
+        run: >
+          Rscript -e 'testthat::test_dir("tests/testthat",
+          reporter = "summary", stop_on_failure = TRUE)'
